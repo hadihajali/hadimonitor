@@ -1,22 +1,3 @@
-# Dependencies and build artifacts
 node_modules/
 .next/
-out/
-.vercel/
-*.tsbuildinfo
-# Environment variables and credentials
-.env
-.env.*
-!.env.example
-*.pem
-*.key
-*.p12
-*.pfx
-secrets/
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-# Logs and editor files
-*.log
-.DS_Store
+.env*
