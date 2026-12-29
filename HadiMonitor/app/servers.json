@@ -1,0 +1,6 @@
+[
+{"id":"srv-1","name":"Web Server","host":"192.168.10.10","os":"Ubuntu 24.04","online":true,"cpu":36,"ram":58,"disk":42,"uptime":"14d 6h"},
+{"id":"srv-2","name":"Database Server","host":"192.168.10.20","os":"Debian 12","online":true,"cpu":62,"ram":76,"disk":73,"uptime":"28d 1h"},
+{"id":"srv-3","name":"HomeLab","host":"192.168.10.30","os":"Proxmox VE","online":true,"cpu":21,"ram":34,"disk":49,"uptime":"8d 12h"},
+{"id":"srv-4","name":"Backup Server","host":"192.168.10.40","os":"Ubuntu 24.04","online":false,"cpu":0,"ram":0,"disk":88,"uptime":"—"}
+]
