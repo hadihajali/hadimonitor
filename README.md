@@ -2,7 +2,7 @@
 
 Mehrsprachiges Web-Dashboard zur Überwachung einer simulierten IT-Infrastruktur. Entwickelt mit Next.js und TypeScript.
 
-**Live-Demo:** https://hadimonitor.vercel.app
+**Live-Demo:** https://monitor.hadihajali.de
 
 ## Funktionen
 
